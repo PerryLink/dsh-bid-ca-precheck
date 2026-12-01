@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
-  <img src="docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="dsh-bid-ca-precheck hero: a bid compliance register whose row 1 response is blank and whose row 2 repeats clause 2.1 and keeps a {{grade}} placeholder; the six-rule checklist marks BC-002 and BC-005 as skipped because their lists are not configured; below, the BC-001 finding card (row 1, response: found, expected, fix) and the report line issues[] 3 · skipped[] 2, with the verdict left to the evaluation committee">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="dsh-bid-ca-precheck hero: a bid compliance register whose row 1 response is blank and whose row 2 repeats clause 2.1 and keeps a {{grade}} placeholder; the six-rule checklist marks BC-002 and BC-005 as skipped because their lists are not configured; below, the BC-001 finding card (row 1, response: found, expected, fix) and the report line issues[] 3 · skipped[] 2, with the verdict left to the evaluation committee">
 </picture>
 
 # dsh-bid-ca-precheck
@@ -49,8 +49,8 @@ It does not decide whether a bid is valid, whether it should be rejected, whethe
 - **What it returns**: a list of what is inconsistent, where, and what to fix; every check that could not run is listed in `skipped` with its reason.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-ca-precheck-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-bid-ca-precheck-flow-v5-light.svg" width="100%" alt="dsh-bid-ca-precheck structure: a clause cross-reference — each of the six rules reads one register column (response, verdict, clause, header, evidence, requirement) and reports a severity plus row and column; BC-002 and BC-005 are skipped because their lists are not configured; issues[] and skipped[] both lead to the reviewer, and the verdict is not in the report">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-flow-v5-light.svg" width="100%" alt="dsh-bid-ca-precheck structure: a clause cross-reference — each of the six rules reads one register column (response, verdict, clause, header, evidence, requirement) and reports a severity plus row and column; BC-002 and BC-005 are skipped because their lists are not configured; issues[] and skipped[] both lead to the reviewer, and the verdict is not in the report">
 </picture>
 
 ## Three-step setup
@@ -88,9 +88,9 @@ It does not decide whether a bid is valid, whether it should be rejected, whethe
    skipped: 2
    ```
 
-   ![Real output of the first run of dsh-bid-ca-precheck](docs/assets/quickstart.png)
+   ![Real output of the first run of dsh-bid-ca-precheck](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/quickstart.png)
 
-![Real output of the first run of dsh-bid-ca-precheck](docs/assets/dsh-bid-ca-precheck-demo.gif)
+![Real output of the first run of dsh-bid-ca-precheck](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

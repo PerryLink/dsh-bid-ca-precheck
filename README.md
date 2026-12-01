@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-ca-precheck-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-bid-ca-precheck-hero-zh-light.webp" width="100%" alt="dsh-bid-ca-precheck 配图：一份投标符合性响应台账，第 1 行响应栏为空，第 2 行条款号 2.1 重复、招标要求残留【填写资质等级】；六条规则清单中 BC-002 与 BC-005 因清单未配置而跳过；下方 BC-001 判定卡写第 1 行 · response 的发现、应填与建议，报告行为 issues[] 3 条 · skipped[] 2 条，结论留给评标委员会">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-zh-light.webp" width="100%" alt="dsh-bid-ca-precheck 配图：一份投标符合性响应台账，第 1 行响应栏为空，第 2 行条款号 2.1 重复、招标要求残留【填写资质等级】；六条规则清单中 BC-002 与 BC-005 因清单未配置而跳过；下方 BC-001 判定卡写第 1 行 · response 的发现、应填与建议，报告行为 issues[] 3 条 · skipped[] 2 条，结论留给评标委员会">
 </picture>
 
 # dsh-bid-ca-precheck
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-bid-ca-precheck
 - **它交什么**：一份「哪一行、哪一栏、差什么、怎么补」的清单；没能执行的检查逐条列入 `skipped` 并写明原因。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-ca-precheck-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-bid-ca-precheck-flow-v5-light.svg" width="100%" alt="dsh-bid-ca-precheck 结构图：条款对照——六条规则各读台账的一栏（投标响应、响应结论、条款号、表头、证明材料、招标要求），逐行给出级别与行号栏名；BC-002 与 BC-005 因清单未配置进 skipped；issues[] 与 skipped[] 两条通道一起进入审核人，结论不在报告里">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-flow-v5-light.svg" width="100%" alt="dsh-bid-ca-precheck 结构图：条款对照——六条规则各读台账的一栏（投标响应、响应结论、条款号、表头、证明材料、招标要求），逐行给出级别与行号栏名；BC-002 与 BC-005 因清单未配置进 skipped；issues[] 与 skipped[] 两条通道一起进入审核人，结论不在报告里">
 </picture>
 
 ## 三步上手
@@ -88,9 +88,9 @@ dsh plugin --profile <name> add dsh-bid-ca-precheck
    skipped: 2
    ```
 
-   ![dsh-bid-ca-precheck 首次运行的真实输出](docs/assets/quickstart.png)
+   ![dsh-bid-ca-precheck 首次运行的真实输出](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/quickstart.png)
 
-![dsh-bid-ca-precheck 首次运行的真实输出](docs/assets/dsh-bid-ca-precheck-demo.gif)
+![dsh-bid-ca-precheck 首次运行的真实输出](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 

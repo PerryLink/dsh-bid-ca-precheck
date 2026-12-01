@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
-  <img src="docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="Imagen de dsh-bid-ca-precheck: un registro de conformidad cuya fila 1 tiene la respuesta vacía y cuya fila 2 repite la cláusula 2.1 y conserva el marcador {{grade}}; la lista de seis reglas marca BC-002 y BC-005 como omitidas porque sus listas no están configuradas; debajo, la tarjeta de BC-001 (fila 1 · response: hallado, esperado, corrección) y la línea issues[] 3 · skipped[] 2, con el dictamen en manos del comité de evaluación">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="Imagen de dsh-bid-ca-precheck: un registro de conformidad cuya fila 1 tiene la respuesta vacía y cuya fila 2 repite la cláusula 2.1 y conserva el marcador {{grade}}; la lista de seis reglas marca BC-002 y BC-005 como omitidas porque sus listas no están configuradas; debajo, la tarjeta de BC-001 (fila 1 · response: hallado, esperado, corrección) y la línea issues[] 3 · skipped[] 2, con el dictamen en manos del comité de evaluación">
 </picture>
 
 # dsh-bid-ca-precheck
@@ -47,8 +47,8 @@ No decide si una oferta es válida, si debe rechazarse, si una respuesta constit
 - **Qué devuelve**: una lista de qué no cuadra, dónde y cómo corregirlo; cada comprobación que no pudo ejecutarse se lista en `skipped` con su motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-bid-ca-precheck-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-bid-ca-precheck-flow-v5-light.svg" width="100%" alt="Estructura de dsh-bid-ca-precheck: una tabla de contraste por cláusulas — cada una de las seis reglas lee una columna del registro (response, verdict, clause, header, evidence, requirement) y devuelve el nivel y la fila y columna; BC-002 y BC-005 se omiten porque sus listas no están configuradas; issues[] y skipped[] llegan juntos al revisor, y el dictamen no está en el informe">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-flow-v5-light.svg" width="100%" alt="Estructura de dsh-bid-ca-precheck: una tabla de contraste por cláusulas — cada una de las seis reglas lee una columna del registro (response, verdict, clause, header, evidence, requirement) y devuelve el nivel y la fila y columna; BC-002 y BC-005 se omiten porque sus listas no están configuradas; issues[] y skipped[] llegan juntos al revisor, y el dictamen no está en el informe">
 </picture>
 
 ## Instalación en tres pasos
@@ -86,9 +86,9 @@ No decide si una oferta es válida, si debe rechazarse, si una respuesta constit
    skipped: 2
    ```
 
-   ![Salida real de la primera ejecución de dsh-bid-ca-precheck](docs/assets/quickstart.png)
+   ![Salida real de la primera ejecución de dsh-bid-ca-precheck](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/quickstart.png)
 
-![Salida real de la primera ejecución de dsh-bid-ca-precheck](docs/assets/dsh-bid-ca-precheck-demo.gif)
+![Salida real de la primera ejecución de dsh-bid-ca-precheck](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
