@@ -8,11 +8,11 @@
 
 # dsh-bid-ca-precheck
 
+Versão atual `0.2.22`.
+
 **Verifica a completude e a coerência interna de um registro de resposta de conformidade da proposta — recebe uma lista do que não bate, onde e como corrigir; o veredicto fica com a comissão de avaliação.**
 
 Um verificador em forma de registro para o DeepSeek Harness: lê um registro de resposta de conformidade da proposta (os requisitos do caderno de encargos e as respostas do proponente, obtidos com os próprios nomes de coluna do registo, em chinês ou em inglês), aplica um pacote de regras versionado (BC-001..BC-006) regra a regra e lista apenas as divergências que consegue apontar dentro do material — sem veredicto de conformidade, sem atribuição de responsabilidade.
-
-Última verificação: DeepSeek Harness.
 
 Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 

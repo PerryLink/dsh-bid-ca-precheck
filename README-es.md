@@ -8,11 +8,11 @@
 
 # dsh-bid-ca-precheck
 
+Versión actual `0.2.22`.
+
 **Comprueba la completitud y la coherencia interna de un registro de respuesta de conformidad de la oferta: obtienes una lista de qué no cuadra, dónde y cómo corregirlo; el dictamen queda en manos de la comisión de evaluación.**
 
 Un verificador con forma de registro para DeepSeek Harness: lee un registro de respuesta de conformidad de la oferta (los requisitos del pliego y las respuestas del licitador, tomados con los propios nombres de columna del registro, en chino o en inglés), aplica un paquete de reglas versionado (BC-001..BC-006) regla por regla y enumera solo las divergencias que puede señalar dentro del material: sin dictamen de cumplimiento, sin atribución de responsabilidad.
-
-Última verificación: DeepSeek Harness.
 
 Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
