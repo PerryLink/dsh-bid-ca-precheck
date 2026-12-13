@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="dsh-bid-ca-precheck hero: a bid compliance register whose row 1 response is blank and whose row 2 repeats clause 2.1 and keeps a {{grade}} placeholder; the six-rule checklist marks BC-002 and BC-005 as skipped because their lists are not configured; below, the BC-001 finding card (row 1, response: found, expected, fix) and the report line issues[] 3 · skipped[] 2, with the verdict left to the evaluation committee">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-ca-precheck real tool-result card: the bid_ca_precheck call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report">
 </picture>
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>bid_ca_precheck</code> tool result — the bid-compliance register path as input and the tool's genuine Markdown report as output (1 warn, 2 checks skipped). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-bid-ca-precheck
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Check a bid compliance response register for completeness and internal consistency — get a list of what is inconsistent, where, and what to fix; the verdict stays with the evaluation committee.**
 
@@ -374,7 +375,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"bid_ca_precheck","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":2}
 ```
 
-The sample input lives in `samples/quickstart/input/`, the expected output in `samples/quickstart/expected/result.json`, and the screenshot at `docs/assets/quickstart.png`. The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and are safe to re-run; the older single-skin diagram and demo images stay in `docs/assets/` for external deep links, while the READMEs reference only the new light/dark pair.
+The sample input lives in `samples/quickstart/input/`, the expected output in `samples/quickstart/expected/result.json`, and the screenshot at `docs/assets/quickstart.png`. The structure diagram is still generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow, safe to re-run); **the hero is now a real screenshot**, `docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png`, captured with Playwright after the DSH dsh-v0.3.0-rc.1 Web UI rendered a real tool-output session built by the pipeline in `00-live/fleet-2026-12-13/assets/toolview-capture/` inside an isolated `DSH_HOME`. The generated hero banner, older single-skin diagram and demo images stay in `docs/assets/` for external deep links.
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `bid`, `precheck`
 

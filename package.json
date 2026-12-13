@@ -1,6 +1,6 @@
 {
   "name": "dsh-bid-ca-precheck",
-  "version": "0.2.21",
+  "version": "0.2.22",
   "description": "投标文件符合性预检（按招标文件逐条核对响应情况，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -28,7 +28,8 @@
     "SECURITY.md",
     "docs/assets/quickstart.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",

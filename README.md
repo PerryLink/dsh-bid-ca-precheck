@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-zh-light.webp" width="100%" alt="dsh-bid-ca-precheck 配图：一份投标符合性响应台账，第 1 行响应栏为空，第 2 行条款号 2.1 重复、招标要求残留【填写资质等级】；六条规则清单中 BC-002 与 BC-005 因清单未配置而跳过；下方 BC-001 判定卡写第 1 行 · response 的发现、应填与建议，报告行为 issues[] 3 条 · skipped[] 2 条，结论留给评标委员会">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-ca-precheck 真实工具结果卡片：DeepSeek Harness Web UI 中 bid_ca_precheck 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>bid_ca_precheck</code> 工具结果的真实渲染——输入为投标符合性响应台账材料路径，输出为工具真实返回的 Markdown 核对报告（1 条 warn、2 项未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-bid-ca-precheck
 
-当前版本 `0.2.21`。
+当前版本 `0.2.22`。
 
 **核对投标符合性响应台账的齐备与自洽——输出一份「哪一行、哪一栏、差什么」的清单，结论留给评标委员会。**
 
@@ -365,7 +366,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"bid_ca_precheck","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":2}
 ```
 
-样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；旧的单版流程图与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的深浅双版。
+样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。结构图仍由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow，可重复执行）；**hero 已换成真实截图** `docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH dsh-v0.3.0-rc.1 Web UI 渲染并交给 Playwright 截图。旧的 hero 横幅、单版流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 Topics：`deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `bid`, `precheck`
 

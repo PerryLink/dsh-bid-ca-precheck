@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="Imagem do dsh-bid-ca-precheck: um registo de conformidade cuja linha 1 tem a resposta vazia e cuja linha 2 repete a cláusula 2.1 e mantém o marcador {{grade}}; a lista das seis regras assinala BC-002 e BC-005 como ignoradas por as listas não estarem configuradas; abaixo, o cartão do BC-001 (linha 1 · response: encontrado, esperado, correção) e a linha issues[] 3 · skipped[] 2, com o veredicto entregue à comissão de avaliação">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado da ferramenta dsh-bid-ca-precheck: a chamada bid_ca_precheck expandida na interface web do DeepSeek Harness, com os seus argumentos de entrada e o relatório de saída">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>bid_ca_precheck</code>: o caminho do registo de resposta como entrada e o relatório Markdown real da ferramenta como saída (1 aviso, 2 verificações não executadas). A sessão é um fixture construído a partir da saída real e carregado pelo host, não um mockup.</sub>
 
 # dsh-bid-ca-precheck
 
@@ -365,7 +366,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"bid_ca_precheck","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":2}
 ```
 
-A entrada do exemplo está em `samples/quickstart/input/`, a saída esperada em `samples/quickstart/expected/result.json` e a captura em `docs/assets/quickstart.png`. As imagens do README são geradas programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) e podem ser reexecutadas sem risco; o diagrama de uma só versão e as imagens de demonstração antigas ficam em `docs/assets/` para ligações externas, e os README só citam o novo par claro/escuro.
+A entrada do exemplo está em `samples/quickstart/input/`, a saída esperada em `samples/quickstart/expected/result.json` e a captura em `docs/assets/quickstart.png`. O diagrama de fluxo continua a ser gerado programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow, pode ser reexecutado); **o hero é agora uma captura real**, `docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png`, obtida com Playwright depois de a interface web do DSH dsh-v0.3.0-rc.1 renderizar uma sessão com saída real da ferramenta criada pela pipeline em `00-live/fleet-2026-12-13/assets/toolview-capture/` num `DSH_HOME` isolado. O banner legado, o diagrama de uma só versão e as imagens de demonstração ficam em `docs/assets/` para ligações externas.
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `bid`, `precheck`
 

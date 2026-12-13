@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-hero-en-light.webp" width="100%" alt="dsh-bid-ca-precheck चित्र: एक अनुरूपता रजिस्टर जिसकी पंक्ति 1 में प्रतिक्रिया खाली है और पंक्ति 2 में क्लॉज़ 2.1 दोहराया गया तथा {{grade}} प्लेसहोल्डर शेष है; छह नियमों की सूची में BC-002 और BC-005 सूची कॉन्फ़िगर न होने से छोड़े गए हैं; नीचे BC-001 कार्ड (पंक्ति 1 · response: पाया, अपेक्षित, सुधार) और रिपोर्ट पंक्ति issues[] 3 · skipped[] 2, निर्णय मूल्यांकन समिति के पास">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png" width="100%" alt="dsh-bid-ca-precheck का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में bid_ca_precheck कॉल खुला हुआ, इनपुट आर्ग्युमेंट और आउटपुट जाँच रिपोर्ट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>bid_ca_precheck</code> टूल-परिणाम का Web UI रेंडर — इनपुट में बोली अनुरूपता रजिस्टर की सामग्री का पथ, आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (1 warn, 2 जाँचें नहीं चलीं)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-bid-ca-precheck
 
@@ -365,7 +366,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"bid_ca_precheck","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":2}
 ```
 
-नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में, और स्क्रीनशॉट `docs/assets/quickstart.png` में है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) से प्रोग्रामेटिक रूप से बनती हैं और दोबारा चलाई जा सकती हैं; पुराना एक-संस्करण आरेख और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में रहते हैं, README केवल नए light/dark जोड़े को संदर्भित करते हैं।
+नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में, और स्क्रीनशॉट `docs/assets/quickstart.png` में है। संरचना आरेख अब भी [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) से प्रोग्रामेटिक रूप से बनता है और दोबारा चलाया जा सकता है; **hero अब वास्तविक स्क्रीनशॉट है** — `docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png`, जिसे DSH dsh-v0.3.0-rc.1 Web UI द्वारा वास्तविक टूल-आउटपुट वाले सत्र को रेंडर करने के बाद Playwright से लिया गया; सत्र `00-live/fleet-2026-12-13/assets/toolview-capture/` की पाइपलाइन ने अलग `DSH_HOME` में बनाया। पुराना hero बैनर, एक-संस्करण आरेख और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में रहते हैं।
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `bid`, `precheck`
 
