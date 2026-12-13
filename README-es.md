@@ -92,7 +92,7 @@ No decide si una oferta es válida, si debe rechazarse, si una respuesta constit
 
 ![Salida real de la primera ejecución de dsh-bid-ca-precheck](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 **Desinstalar**: `dsh plugin --profile <name> remove dsh-bid-ca-precheck` (o elimina la fila del patch del perfil).
 

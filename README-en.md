@@ -7,7 +7,7 @@
 
 # dsh-bid-ca-precheck
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check a bid compliance response register for completeness and internal consistency — get a list of what is inconsistent, where, and what to fix; the verdict stays with the evaluation committee.**
 
@@ -92,7 +92,7 @@ It does not decide whether a bid is valid, whether it should be rejected, whethe
 
 ![Real output of the first run of dsh-bid-ca-precheck](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 **Uninstall**: `dsh plugin --profile <name> remove dsh-bid-ca-precheck` (or remove the row from the profile patch).
 

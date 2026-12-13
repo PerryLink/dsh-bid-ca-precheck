@@ -92,7 +92,7 @@ dsh plugin --profile <name> add dsh-bid-ca-precheck
 
 ![dsh-bid-ca-precheck के पहले रन का वास्तविक आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-bid-ca-precheck/main/docs/assets/dsh-bid-ca-precheck-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 **अनइंस्टॉल**: `dsh plugin --profile <name> remove dsh-bid-ca-precheck` (या प्रोफ़ाइल patch से वह पंक्ति हटा दें)।
 
