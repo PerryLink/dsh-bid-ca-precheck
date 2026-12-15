@@ -171,6 +171,8 @@ Salida:
 | ¿Qué filas deben llevar evidencia? | `BC-005`: toda fila cuyo texto de `requirement` contenga por inclusión una de sus palabras clave de alto riesgo. `highRiskKeywords` viene vacía, así que hasta que la rellene la regla se informa en `skipped` en lugar de pasar en silencio. Solo comprueba que la columna `evidence` esté rellena, no si la evidencia es válida o suficiente. |
 | Algunas filas aún dicen 【……】 o `待填` en la columna de requisitos. | `BC-006` las informa: `【`, `】`, `{{`, `}}`, `XXX`, `待填`, `TBD` y términos parecidos que quedan en la columna `requirement` suelen indicar que el registro se copió de una plantilla y nunca se rellenó. La lista de términos es suya para ajustarla. La regla solo señala el marcador; no decide si el requisito en sí es real. |
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Normas que sigue
 
 | Documento | Referencia | Reglas que la citan |
@@ -328,7 +330,7 @@ Este plugin no reutiliza ninguna superficie de otro plugin ni modifica ninguna:
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un lote de registros use `ptc` |
