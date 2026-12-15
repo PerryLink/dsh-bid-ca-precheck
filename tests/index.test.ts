@@ -254,6 +254,40 @@ describe('report rendering', () => {
     expect(view.markdown).toContain('未执行的检查')
     expect(JSON.parse(view.reportJson)).toMatchObject({ plugin: pluginName, summary: report.summary })
   })
+
+  it('guards plugin-authored wording but not material text', async () => {
+    const material = await readFile(join(fixturesRoot, 'BC-001', 'BC-001-unsafe.json'), 'utf8')
+    const report = await runFixture(material, 'BC-001-unsafe.json')
+    const materialProbe = {
+      id: 'material-probe',
+      ruleId: 'PROBE-002',
+      severity: 'warn' as const,
+      locator: {},
+      found: '材料原文含违规字样',
+      expected: '字段应填写',
+      basis: '依据说明',
+    }
+    const materialView = buildView({
+      ...report,
+      target: '不合规材料',
+      warnings: ['材料含违规字样'],
+      issues: [...report.issues, materialProbe],
+    })
+    expect(materialView.markdown).toContain('材料原文含违规字样')
+    expect(materialView.markdown).toContain('不合规材料')
+    expect(materialView.warnings).toEqual(['材料含违规字样'])
+    const authorProbe = {
+      id: 'author-probe',
+      ruleId: 'PROBE-001',
+      severity: 'warn' as const,
+      locator: {},
+      found: '材料原文',
+      expected: '该材料构成违规',
+      basis: '探针',
+    }
+    expect(() => buildView({ ...report, issues: [...report.issues, authorProbe] })).toThrow(/forbidden/)
+    expect(() => buildView({ ...report, plugin: '违规插件' })).toThrow(/forbidden/)
+  })
 })
 
 describe('plugin contract', () => {
