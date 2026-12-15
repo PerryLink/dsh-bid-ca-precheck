@@ -2,9 +2,13 @@
 
 ## [Unreleased]
 
+## [0.2.23] - 2026-12-15
+
 ### Fixed
 
-- Docs: add the missing `current version` line to README-es/pt/hi (`0.2.22`, matching `package.json`); remove 3 duplicate `DeepSeek Harness.` verification-stamp leftovers, keeping the single `dsh-v0.3.0-rc.1` (2026-12-12) line per README.
+- Docs: add the missing `current version` line to README-es/pt/hi (`0.2.23`, matching `package.json`); remove 3 duplicate `DeepSeek Harness.` verification-stamp leftovers, keeping the single `dsh-v0.3.0-rc.1` (2026-12-12) line per README.
+
+- Audit follow-ups and release metadata refresh; DSH 0.3.x compatibility documentation alignment.
 
 ## [0.2.22] - 2026-12-13
 

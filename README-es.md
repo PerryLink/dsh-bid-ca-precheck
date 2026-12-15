@@ -8,7 +8,7 @@
 
 # dsh-bid-ca-precheck
 
-Versión actual `0.2.22`.
+Versión actual `0.2.23`.
 
 **Comprueba la completitud y la coherencia interna de un registro de respuesta de conformidad de la oferta: obtienes una lista de qué no cuadra, dónde y cómo corregirlo; el dictamen queda en manos de la comisión de evaluación.**
 
