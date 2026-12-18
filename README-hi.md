@@ -8,18 +8,18 @@
 
 # dsh-bid-ca-precheck
 
-वर्तमान संस्करण `0.2.23`।
+वर्तमान संस्करण `0.2.24`।
 
 **बोली अनुरूपता प्रतिक्रिया रजिस्टर की पूर्णता और आंतरिक सहमति जाँचता है — «कौन-सी पंक्ति, कौन-सा कॉलम, क्या अंतर» की सूची देता है; अंतिम निर्णय मूल्यांकन समिति का रहता है।**
 
 DeepSeek Harness के लिए रजिस्टर-आकार का जाँचकर्ता: एक बोली अनुरूपता प्रतिक्रिया रजिस्टर पढ़ता है (निविदा की आवश्यकताएँ और बोली लगाने वाले के उत्तर, रजिस्टर के अपने चीनी या अंग्रेज़ी कॉलम-नामों से लिए गए), संस्करण-बद्ध नियम-पैक (BC-001..BC-006) नियम-दर-नियम लागू करता है, और केवल वही अंतर सूचीबद्ध करता है जिन्हें सामग्री के भीतर इंगित किया जा सकता है — कोई अनुरूपता निर्णय नहीं, कोई दायित्व-निर्धारण नहीं।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.3.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
+[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
 [![npm](https://img.shields.io/npm/v/dsh-bid-ca-precheck?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-bid-ca-precheck)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-bid-ca-precheck/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-bid-ca-precheck/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24-339933?style=flat-square&labelColor=2B3245)](#संगतता)
