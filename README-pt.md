@@ -8,7 +8,7 @@
 
 # dsh-bid-ca-precheck
 
-Versão atual `0.2.25`.
+Versão atual `0.2.26`.
 
 **Verifica a completude e a coerência interna de um registro de resposta de conformidade da proposta — recebe uma lista do que não bate, onde e como corrigir; o veredicto fica com a comissão de avaliação.**
 

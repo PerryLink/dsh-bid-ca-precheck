@@ -8,7 +8,7 @@
 
 # dsh-bid-ca-precheck
 
-Current version `0.2.25`.
+Current version `0.2.26`.
 
 **Check a bid compliance response register for completeness and internal consistency — get a list of what is inconsistent, where, and what to fix; the verdict stays with the evaluation committee.**
 
