@@ -1,7 +1,7 @@
 {
   "name": "dsh-bid-ca-precheck",
   "version": "0.2.26",
-  "description": "投标文件符合性预检（按招标文件逐条核对响应情况，仅提示差异，不作出定性结论）",
+  "description": "投标文件符合性响应台账预检插件：按招标要求逐条核对台账响应、条款号唯一性与佐证记录并标注差异。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "samples",
     "TROUBLESHOOTING.md",
