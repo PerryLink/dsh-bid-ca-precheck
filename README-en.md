@@ -20,6 +20,13 @@ Pre-check bid compliance response ledgers for completeness and internal consiste
 dsh plugin --profile <name> add dsh-bid-ca-precheck
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/BC-001-unsafe.json`)*
+
+
 ### 2. Run with the bundled sample
 
 Ask DeepSeek Harness in chat:
