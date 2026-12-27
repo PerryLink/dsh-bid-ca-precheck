@@ -8,6 +8,11 @@
 
 ![dsh-bid-ca-precheck 工具卡片](docs/assets/dsh-bid-ca-precheck-tool-card-2026-12-13.png)
 
+
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
 ## 简介
 
 `dsh-bid-ca-precheck` 是面向投标专员与招标代理机构的 DeepSeek Harness（DSH）纯本地台账预检插件。它只读解析 JSON/YAML 投标符合性响应台账（自动适配中英文列名），依据随包规则包 `rules/bid-ca-precheck.yaml` 逐行检查每条招标要求是否填写响应、结论口径是否合规、条款号是否唯一、表头项目与投标人是否齐备、高风险条款是否附带证明材料，以及招标要求栏是否存在未替换的模板占位符。
@@ -29,6 +34,11 @@ dsh plugin --profile <name> add dsh-bid-ca-precheck
 插件将读取自带样例 `samples/quickstart/input/BC-001-unsafe.json`，输出命中条目（1 条 `warn`、`skipped: 2`）及对应行号与栏名。
 
 ![dsh-bid-ca-precheck 快速上手示例](docs/assets/quickstart.png)
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -64,7 +74,7 @@ dsh plugin --profile <name> add dsh-bid-ca-precheck
 ## 兼容性
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · 纯本地只读规则核查
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · 纯本地只读规则核查
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
