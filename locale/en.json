@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Bid compliance precheck",
-    "description": "Check a bid compliance response register for completeness and internal consistency — get a list of what is inconsistent, where, and what to fix; the verdict stays with the evaluation committee."
+    "description": "Check a bid compliance response register for completeness and internal consistency — get a list of what is inconsistent, where, and what to fix; the verdict stays with the evaluation committee.",
+    "detail": "docs/MARKET-en.md"
   }
 }
